@@ -1,0 +1,3 @@
+Install runtime-requirements.txt and requirements-build.txt using Python 3.11 x64.
+Run python -m tools.build_release with --flasher and --logger pointing at the included backends.
+Inno Setup 6 is needed for --iscc. See packaging/README.md.
